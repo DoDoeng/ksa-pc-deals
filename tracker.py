@@ -18,27 +18,12 @@ MAX_SAR = 6200
 STORES = [
     {
         "store": "PCD",
-        "url": "https://pcd.com.sa",
+        "url": "https://pcd.com.sa/product-category/professional-pcs",
         "use_browser": False,
-    },
-    {
-        "store": "TechTronic",
-        "url": "https://techtronic.sa",
-        "use_browser": False,
-    },
-    {
-        "store": "Jarir",
-        "url": "https://jarir.com",
-        "use_browser": True,
     },
     {
         "store": "Amazon.sa",
-        "url": "https://amazon.sa",
-        "use_browser": True,
-    },
-    {
-        "store": "Noon",
-        "url": "https://noon.com",
+        "url": "https://www.amazon.sa/s?k=PC+Prebuilt",
         "use_browser": True,
     },
 ]
