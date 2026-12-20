@@ -110,7 +110,7 @@ def extract_products(store_name, base_url, html):
     return found
 
 def send_telegram(msg):
-    url = f"https://telegram.org{BOT_TOKEN}/sendMessage"
+    url = "https://" + "api.telegram.org/bot" + BOT_TOKEN + "/sendMessage"
     requests.post(
         url,
         json={"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML", "disable_web_page_preview": True},
