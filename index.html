@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>KSA Pre-Built Shop (5k–6k SAR)</title>
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; background: #0f172a; color: #f8fafc; padding: 16px; }
+    header { margin-bottom: 14px; }
+    h1 { font-size: 1.25rem; margin: 0 0 4px; }
+    .meta { font-size: 0.8rem; color: #94a3b8; }
+    .filters { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 12px; }
+    .btn { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; white-space: nowrap; cursor: pointer; }
+    .btn.active { background: #3b82f6; border-color: #3b82f6; color: #fff; font-weight: 600; }
+    .grid { display: grid; gap: 12px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px; }
+    .top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .store-tag { background: #334155; padding: 3px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 600; }
+    .badge-drop { background: #16a34a; color: #fff; padding: 3px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; }
+    .badge-new { background: #2563eb; color: #fff; padding: 3px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700; }
+    .title { font-size: 0.95rem; line-height: 1.4; margin-bottom: 10px; color: #f1f5f9; }
+    .bottom-row { display: flex; justify-content: space-between; align-items: center; }
+    .price { font-size: 1.15rem; font-weight: 700; color: #38bdf8; }
+    .old-price { font-size: 0.8rem; color: #94a3b8; text-decoration: line-through; margin-left: 6px; }
+    .visit { background: #3b82f6; color: #fff; text-decoration: none; padding: 7px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🖥 KSA Pre-Built PCs (5k–6k SAR)</h1>
+    <div class="meta" id="updated">Loading latest prices...</div>
+  </header>
+
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+
+  <script>
+    const STORES = ["All", "PCD", "TechTronic", "Jarir", "Amazon.sa", "Noon"];
+    let activeStore = "All";
+    let allItems = [];
+
+    function renderFilters() {
+      const container = document.getElementById("filters");
+      container.innerHTML = STORES.map(s =>
+        `<button class="btn ${s === activeStore ? 'active' : ''}" onclick="setStore('${s}')">${s}</button>`
+      ).join("");
+    }
+
+    function setStore(store) {
+      activeStore = store;
+      renderFilters();
+      renderCards();
+    }
+
+    function renderCards() {
+      const grid = document.getElementById("grid");
+      const filtered = activeStore === "All"
+        ? allItems
+        : allItems.filter(i => i.store === activeStore);
+
+      filtered.sort((a, b) => a.price - b.price);
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card">No builds found in the 4,500–6,200 SAR range for ${activeStore} yet.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        let badge = "";
+        if (item.status === "drop") badge = `<span class="badge-drop">PRICE DROP</span>`;
+        else if (item.status === "new") badge = `<span class="badge-new">NEW</span>`;
+
+        const prevHtml = (item.prev_price && item.prev_price > item.price)
+          ? `<span class="old-price">${item.prev_price.toLocaleString()} SAR</span>` : "";
+
+        return `
+          <div class="card">
+            <div class="top-row">
+              <span class="store-tag">${item.store}</span>
+              ${badge}
+            </div>
+            <div class="title">${item.title}</div>
+            <div class="bottom-row">
+              <div><span class="price">${item.price.toLocaleString()} SAR</span>${prevHtml}</div>
+              <a class="visit" href="${item.url}" target="_blank">Open Store →</a>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    async function init() {
+      renderFilters();
+      const res = await fetch("./data.json?t=" + Date.now());
+      const data = await res.json();
+      document.getElementById("updated").textContent = "Last checked: " + data.updated_at;
+      allItems = Object.values(data.items || {});
+      renderCards();
+    }
+    init();
+  </script>
+</body>
+</html>
