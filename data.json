@@ -1,4 +1,55 @@
 {
-  "updated_at": "2026-12-24 05:34 PM KSA",
-  "items": {}
+  "updated_at": "2026-12-25 05:28 PM KSA",
+  "items": {
+    "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, H610M Mothe": {
+      "id": "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, H610M Mothe",
+      "store": "Amazon.sa",
+      "title": "INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, H610M Motherboard, RTX 5060 8GB GPU, Intel Core i5-14400F CPU, 16GB DDR4 RAM, 1TB SSD M.2, Wi-Fi, Digital ARGB Air Cooler, 650W PSU, Windows Pro) White",
+      "price": 5699.0,
+      "url": "https://www.amazon.sa/-/en/INFINIARC-Desktop-Motherboard-i5-14400F-Digital/dp/B0HP1FXHWF/ref=sr_1_1",
+      "prev_price": null,
+      "lowest_price": 5699.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F,": {
+      "id": "Amazon.sa::TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F,",
+      "store": "Amazon.sa",
+      "title": "TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F, H610,16GB DDR4",
+      "price": 5349.0,
+      "url": "https://www.amazon.sa/-/en/TechTroniX-TTX-ECO-Gaming-Assembly-i5-14400F/dp/B0FF3G34CP/ref=sr_1_8",
+      "prev_price": null,
+      "lowest_price": 5349.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ": {
+      "id": "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ",
+      "store": "Amazon.sa",
+      "title": "Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 8GB / 32GB DDR4-3200MHz RAM / 1TB NVMe SSD /7 ARGB Fans/Wifi & Bluetooth/Black Case",
+      "price": 5379.0,
+      "url": "https://www.amazon.sa/-/en/Gasin-Vega-Max-Gaming-DDR4-3200MHz/dp/B0HBVKF43N/ref=sr_1_11",
+      "prev_price": null,
+      "lowest_price": 5379.0,
+      "status": "tracked"
+    },
+    "Amazon.sa::LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4": {
+      "id": "Amazon.sa::LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4",
+      "store": "Amazon.sa",
+      "title": "LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVME SSD, Prebuilt Tower PC with Integrated Graphics, WiFi, RGB Cooling Fans, for Home Office and Student, White Tempered Glass Case",
+      "price": 4726.02,
+      "url": "https://www.amazon.sa/-/en/LXZ-Computer-Prebuilt-Integrated-Graphics/dp/B0DQDFNDZD/ref=sr_1_33",
+      "prev_price": null,
+      "lowest_price": 4726.02,
+      "status": "tracked"
+    },
+    "Amazon.sa::LXZ Gaming Desktop PC, Ryzen 5 4500, RX 6500 XT, 16GB RAM, 5": {
+      "id": "Amazon.sa::LXZ Gaming Desktop PC, Ryzen 5 4500, RX 6500 XT, 16GB RAM, 5",
+      "store": "Amazon.sa",
+      "title": "LXZ Gaming Desktop PC, Ryzen 5 4500, RX 6500 XT, 16GB RAM, 512GB SSD, Black",
+      "price": 5690.98,
+      "url": "https://www.amazon.sa/-/en/LXZ-Desktop-Prebuilt-Computer-Streaming/dp/B0HDZMTWQM/ref=sr_1_42",
+      "prev_price": null,
+      "lowest_price": 5690.98,
+      "status": "tracked"
+    }
+  }
 }
