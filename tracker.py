@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 DATA_FILE = "data.json"
-SHOP_URL = "https://github.io"
+SHOP_URL = "https://dodoeng.github.io/ksa-pc-deals/"
 
 MIN_SAR = 4500
 MAX_SAR = 6200
