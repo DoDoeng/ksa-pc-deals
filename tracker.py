@@ -36,40 +36,47 @@ def fetch_html(url, use_browser=False):
     if not use_browser:
         r = requests.get(url, headers=HEADERS, timeout=25)
         return r.text
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=True,
-            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
-        )
-        context = browser.new_context(
-            user_agent=HEADERS["User-Agent"],
-            viewport={"width": 1366, "height": 900},
-            locale="en-US",
-        )
-        page = context.new_page()
-        page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_timeout(5000)
-        page.mouse.wheel(0, 1800)
-        page.wait_for_timeout(2000)
-        html = page.content()
-        browser.close()
-        return html
+    html = ""
+    for attempt in range(2):
+        with sync_playwright() as p:
+            browser = p.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            )
+            context = browser.new_context(
+                user_agent=HEADERS["User-Agent"],
+                viewport={"width": 1366, "height": 900},
+                locale="en-US",
+            )
+            page = context.new_page()
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            page.wait_for_timeout(5000)
+            page.mouse.wheel(0, 2000)
+            page.wait_for_timeout(2000)
+            html = page.content()
+            browser.close()
+            if "Robot Check" not in html and len(html) > 20000:
+                return html
+    return html
 
 def parse_price(text):
     if not text:
         return None
-    # Remove GPU/CPU model numbers like "RTX 5060" or "i5 14400" so they aren't mistaken for SAR prices
-    cleaned_models = re.sub(r"(?:RTX|GTX|RX|i5|i7|i9|Ryzen\s*\d)\s*\d{4}", "", text, flags=re.IGNORECASE)
+    cleaned_models = re.sub(
+        r"(?:RTX|GTX|RX|i5|i7|i9|Ryzen\s*\d|DDR\d|SSD|RAM|GB|TB|W)\s*\d{3,4}",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
     cleaned = cleaned_models.replace(",", "").replace(" ", "")
     matches = re.findall(r"\d+(?:\.\d+)?", cleaned)
     valid = [float(m) for m in matches if 1500 <= float(m) <= 25000]
-    # min(valid) picks the actual sale price instead of the crossed-out old price
     return min(valid) if valid else None
 
 def extract_products(store_name, base_url, html):
     soup = BeautifulSoup(html, "html.parser")
     found = []
-    seen_urls = set()
+    seen_titles = set()
 
     # 1. Amazon.sa search cards
     if store_name == "Amazon.sa":
@@ -85,10 +92,10 @@ def extract_products(store_name, base_url, html):
             href = link_el["href"]
             if href.startswith("/"):
                 href = "https://www.amazon.sa" + href.split("?")[0]
-            if href in seen_urls:
-                continue
-            seen_urls.add(href)
             title = re.sub(r"\s+", " ", title_el.get_text(" ", strip=True))
+            if title in seen_titles:
+                continue
+            seen_titles.add(title)
             found.append({
                 "id": f"{store_name}::{title[:60]}",
                 "store": store_name,
@@ -98,39 +105,33 @@ def extract_products(store_name, base_url, html):
             })
         return found
 
-    # 2. PCD product links (walks up from each /product/ link to find its card price)
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        if "/product/" not in href:
-            continue
-        if href.startswith("/"):
-            href = "https://pcd.com.sa" + href
-        if href in seen_urls:
+    # 2. PCD product cards (every PC card on PCD uses an <h2> title inside its card box)
+    for h2 in soup.find_all("h2"):
+        title = re.sub(r"\s+", " ", h2.get_text(" ", strip=True))
+        if len(title) < 12 or title in seen_titles:
             continue
 
-        container = a.parent
+        card = h2.parent
+        price = None
+        href = "https://pcd.com.sa"
         for _ in range(4):
-            if container and container.parent:
-                txt = container.get_text(" ", strip=True)
-                if "SAR" in txt or "ريال" in txt or "ضريبة" in txt:
-                    break
-                container = container.parent
+            if not card or len(card.find_all("h2")) > 1:
+                break
+            p = parse_price(card.get_text(" ", strip=True))
+            if p:
+                price = p
+                link = card.find("a", href=True)
+                if link:
+                    href = link["href"]
+                    if href.startswith("/"):
+                        href = "https://pcd.com.sa" + href
+                break
+            card = card.parent
 
-        if not container:
-            continue
-
-        blob = container.get_text(" ", strip=True)
-        price = parse_price(blob)
         if not price or not (MIN_SAR <= price <= MAX_SAR):
             continue
 
-        heading = container.select_one("h2, h3, h4")
-        title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
-        title = re.sub(r"\s+", " ", title).strip()
-        if len(title) < 6:
-            continue
-
-        seen_urls.add(href)
+        seen_titles.add(title)
         found.append({
             "id": f"{store_name}::{title[:60]}",
             "store": store_name,
