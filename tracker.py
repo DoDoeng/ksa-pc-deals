@@ -106,27 +106,28 @@ def extract_products(store_name, base_url, html):
         return found
 
     # 2. PCD product cards (every PC card on PCD uses an <h2> title inside its card box)
-    for h2 in soup.find_all("h2"):
-        title = re.sub(r"\s+", " ", h2.get_text(" ", strip=True))
-        if len(title) < 12 or title in seen_titles:
-            continue
+   for h2 in soup.find_all(["h2", "h3"]):
+    title = re.sub(r"\s+", " ", h2.get_text(" ", strip=True))
+    if len(title) < 12 or title in seen_titles:
+        continue
 
-        card = h2.parent
-        price = None
-        href = "https://pcd.com.sa"
-        for _ in range(4):
-            if not card or len(card.find_all("h2")) > 1:
-                break
-            p = parse_price(card.get_text(" ", strip=True))
-            if p:
-                price = p
-                link = card.find("a", href=True)
-                if link:
-                    href = link["href"]
-                    if href.startswith("/"):
-                        href = "https://pcd.com.sa" + href
-                break
-            card = card.parent
+    card = h2.parent
+    price = None
+    href = "https://pcd.com.sa"
+    for _ in range(4):
+        if not card or len(card.find_all(["h2", "h3"])) > 1:
+            break
+        p = parse_price(card.get_text(" ", strip=True))
+        if p:
+            price = p
+            link = card.find("a", href=True)
+            if link:
+                href = link["href"]
+                if href.startswith("/"):
+                    href = "https://pcd.com.sa" + href
+            break
+        card = card.parent
+
 
         if not price or not (MIN_SAR <= price <= MAX_SAR):
             continue
