@@ -17,7 +17,7 @@ MAX_SAR = 6200
 STORES = [
     {
         "store": "PCD",
-        "url": "https://pcd.com.sa",
+        "url": "https://pcd.com.sa/en/product-category/professional-pcs?min_price=4500&max_price=6200",
         "use_browser": True,
     },
     {
@@ -51,7 +51,7 @@ def fetch_html(url, use_browser=False):
             page = context.new_page()
             page.goto(url, wait_until="domcontentloaded", timeout=45000)
             page.wait_for_timeout(5000)
-            page.mouse.wheel(0, 2000)
+            page.mouse.wheel(0, 2200)
             page.wait_for_timeout(2000)
             html = page.content()
             browser.close()
@@ -78,7 +78,6 @@ def extract_products(store_name, base_url, html):
     found = []
     seen_titles = set()
 
-    # 1. Amazon.sa search cards
     if store_name == "Amazon.sa":
         for card in soup.select("[data-component-type='s-search-result']"):
             title_el = card.select_one("h2")
@@ -105,37 +104,36 @@ def extract_products(store_name, base_url, html):
             })
         return found
 
-    # 2. PCD product cards (every PC card on PCD uses an <h2> title inside its card box)
-   for h2 in soup.find_all(["h2", "h3"]):
-    title = re.sub(r"\s+", " ", h2.get_text(" ", strip=True))
-    if len(title) < 12 or title in seen_titles:
-        continue
+    # PCD: Every PC card has an <h2> title inside a card container with "tax included"
+    for h2 in soup.find_all(["h2", "h3"]):
+        title = re.sub(r"\s+", " ", h2.get_text(" ", strip=True))
+        if len(title) < 12 or title in seen_titles:
+            continue
 
-    card = h2.parent
-    price = None
-    href = "https://pcd.com.sa"
-    for _ in range(4):
-        if not card or len(card.find_all(["h2", "h3"])) > 1:
-            break
-        p = parse_price(card.get_text(" ", strip=True))
-        if p:
-            price = p
-            link = card.find("a", href=True)
-            if link:
-                href = link["href"]
-                if href.startswith("/"):
-                    href = "https://pcd.com.sa" + href
-            break
-        card = card.parent
-
+        card = h2.parent
+        price = None
+        href = base_url
+        for _ in range(5):
+            if not card or len(card.find_all(["h2", "h3"])) > 1:
+                break
+            p = parse_price(card.get_text(" ", strip=True))
+            if p:
+                price = p
+                link = card.find("a", href=True)
+                if link:
+                    href = link["href"]
+                    if href.startswith("/"):
+                        href = "https://pcd.com.sa" + href
+                break
+            card = card.parent
 
         if not price or not (MIN_SAR <= price <= MAX_SAR):
             continue
 
         seen_titles.add(title)
         found.append({
-            "id": f"{store_name}::{title[:60]}",
-            "store": store_name,
+            "id": f"PCD::{title[:60]}",
+            "store": "PCD",
             "title": title,
             "price": price,
             "url": href,
