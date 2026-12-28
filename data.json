@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:09 PM KSA",
+  "updated_at": "2026-12-28 08:26 PM KSA",
   "items": {
     "PCD::PC GAMING Ultra 5 230F, RTX 3050, 16GB, SSD 1TB, WINDOWS 11,": {
       "id": "PCD::PC GAMING Ultra 5 230F, RTX 3050, 16GB, SSD 1TB, WINDOWS 11,",
@@ -14,9 +14,9 @@
     "PCD::PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 500GB, WINDOWS": {
       "id": "PCD::PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 500GB, WINDOWS",
       "store": "PCD",
-      "title": "PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 500GB, WINDOWS 11, PCD LEGEND FOR GAMING",
-      "price": 4699.0,
-      "url": "https://pcd.com.sa/en/product/pc-gaming-i5-12400-f-rtx-3060-16-gb-ddr-4-ssd-500-gb-windows-11-pcd-legend-for-gaming",
+      "title": "PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 500GB, WINDOWS 11, PCD LEGEND FOR GAMING WITH MONITOR",
+      "price": 5151.0,
+      "url": "https://pcd.com.sa/en/product/pc-gaming-i5-12400f-rtx-3060-16-gb-ddr4-ssd-500-gb-windows-11-pcd-legend-for-gaming-with-monitor",
       "prev_price": 4699.0,
       "lowest_price": 4699.0,
       "status": "tracked"
@@ -69,16 +69,6 @@
       "url": "https://pcd.com.sa/en/product/pc-gaming-ultra-5-225-f-rtx-3050-16-gb-ssd-1-tb-windows-11-pcd-the-one-for-gaming-with-monitor",
       "prev_price": 4949.0,
       "lowest_price": 4949.0,
-      "status": "tracked"
-    },
-    "PCD::PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 512GB, WINDOWS": {
-      "id": "PCD::PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 512GB, WINDOWS",
-      "store": "PCD",
-      "title": "PC GAMING i5 12400F, RTX 3060, 16GB DDR4, SSD 512GB, WINDOWS 11, PCD LEGEND FOR GAMING WITH MONITOR",
-      "price": 5151.0,
-      "url": "https://pcd.com.sa/en/product/pc-gaming-i5-12400f-rtx-3060-16-gb-ddr4-ssd-512-gb-windows-11-pcd-legend-for-gaming-with-monitor",
-      "prev_price": 5151.0,
-      "lowest_price": 5151.0,
       "status": "tracked"
     },
     "PCD::PC GAMING, i5 14400F, RTX 3060, 16GB, SSD 1TB, WINDOWS 11, P": {
@@ -191,34 +181,64 @@
       "lowest_price": 5699.0,
       "status": "tracked"
     },
+    "Amazon.sa::ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB": {
+      "id": "Amazon.sa::ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB",
+      "store": "Amazon.sa",
+      "title": "ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB NVMe SSD, H610M-A WIFI Panel, 750W, RGB Cooling",
+      "price": 5399.0,
+      "url": "https://www.amazon.sa/-/en/ASA-Gaming-i5-14400F-H610M-Cooling/dp/B0GJLS46F5/ref=sr_1_6",
+      "prev_price": null,
+      "lowest_price": 5399.0,
+      "status": "new"
+    },
     "Amazon.sa::TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F,": {
       "id": "Amazon.sa::TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F,",
       "store": "Amazon.sa",
       "title": "TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F, H610,16GB DDR4",
       "price": 5299.0,
-      "url": "https://www.amazon.sa/-/en/TechTroniX-TTX-ECO-Gaming-Assembly-i5-14400F/dp/B0FF3G34CP/ref=sr_1_5",
-      "prev_price": 5349.0,
+      "url": "https://www.amazon.sa/-/en/TechTroniX-TTX-ECO-Gaming-Assembly-i5-14400F/dp/B0FF3G34CP/ref=sr_1_8",
+      "prev_price": 5299.0,
       "lowest_price": 5299.0,
-      "status": "drop"
-    },
-    "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ": {
-      "id": "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ",
-      "store": "Amazon.sa",
-      "title": "Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 8GB / 32GB DDR4-3200MHz RAM / 1TB NVMe SSD /7 ARGB Fans/Wifi & Bluetooth/Black Case",
-      "price": 5379.0,
-      "url": "https://www.amazon.sa/-/en/Gasin-Vega-Max-Gaming-DDR4-3200MHz/dp/B0HBVKF43N/ref=sr_1_11",
-      "prev_price": 5379.0,
-      "lowest_price": 5379.0,
       "status": "tracked"
     },
-    "Amazon.sa::Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeo": {
-      "id": "Amazon.sa::Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeo",
+    "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Moth": {
+      "id": "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Moth",
       "store": "Amazon.sa",
-      "title": "Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeon RX 580 8GB,",
-      "price": 5012.26,
-      "url": "https://www.amazon.sa/-/en/Desktop-Computer-Bluetooth-Windows-Cooled%EF%BC%8C650W/dp/B0HF6R7QRL/ref=sr_1_33",
+      "title": "INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Motherboard, RTX 5060 8GB GPU, Intel Core Ultra 5 225F CPU, 16GB DDR5 RAM, 1TB SSD M.2, Digital ARGB Air Cooler, 650W PSU, Windows Pro) Black",
+      "price": 5899.0,
+      "url": "https://www.amazon.sa/-/en/INFINIARC-Desktop-Motherboard-Digital-Windows/dp/B0HP1J722T/ref=sr_1_10",
       "prev_price": null,
-      "lowest_price": 5012.26,
+      "lowest_price": 5899.0,
+      "status": "new"
+    },
+    "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5": {
+      "id": "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5",
+      "store": "Amazon.sa",
+      "title": "TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5-14400F || H610 + WiFi-Bluetooth || 16GB DDR4 || 1TB M.2",
+      "price": 5449.0,
+      "url": "https://www.amazon.sa/-/en/TechTroniX-Gaming-Bundle-i5-14400F-WiFi-Bluetooth/dp/B0FSKZ77GH/ref=sr_1_11",
+      "prev_price": null,
+      "lowest_price": 5449.0,
+      "status": "new"
+    },
+    "Amazon.sa::ASA Gaming PC with i5-14400F Processor, H610M-A WIFI Motherb": {
+      "id": "Amazon.sa::ASA Gaming PC with i5-14400F Processor, H610M-A WIFI Motherb",
+      "store": "Amazon.sa",
+      "title": "ASA Gaming PC with i5-14400F Processor, H610M-A WIFI Motherboard, 16GB DDR4, RTX 5060 8GB Graphics Card - FAN White Cooler, 750W Power Supply",
+      "price": 5019.0,
+      "url": "https://www.amazon.sa/-/en/ASA-Gaming-i5-14400F-Motherboard-5060/dp/B0GLQSK9QN/ref=sr_1_15",
+      "prev_price": null,
+      "lowest_price": 5019.0,
+      "status": "new"
+    },
+    "Amazon.sa::Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, R": {
+      "id": "Amazon.sa::Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, R",
+      "store": "Amazon.sa",
+      "title": "Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, RTX 5060 Ti 8GB OC, 16GB RAM DDR4 3600MT/s (2x8),H610M-A CSM D4, 1TB NVMe SSD, 750W Bronze PSU, 7 ARGB Fans, Windows 11 Pro, 2-Year Warranty",
+      "price": 5299.0,
+      "url": "https://www.amazon.sa/-/en/Tech-Solution-Arctic-Gaming-H610M/dp/B0GRBRMSN9/ref=sr_1_19",
+      "prev_price": null,
+      "lowest_price": 5299.0,
       "status": "new"
     },
     "Amazon.sa::LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4": {
@@ -226,20 +246,20 @@
       "store": "Amazon.sa",
       "title": "LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVME SSD, Prebuilt Tower PC with Integrated Graphics, WiFi, RGB Cooling Fans, for Home Office and Student, White Tempered Glass Case",
       "price": 4726.02,
-      "url": "https://www.amazon.sa/-/en/LXZ-Computer-Prebuilt-Integrated-Graphics/dp/B0DQDFNDZD/ref=sr_1_39",
+      "url": "https://www.amazon.sa/-/en/LXZ-Computer-Prebuilt-Integrated-Graphics/dp/B0DQDFNDZD/ref=sr_1_29",
       "prev_price": 4726.02,
       "lowest_price": 4726.02,
       "status": "tracked"
     },
-    "Amazon.sa::Gaming PC – Intel Core i5-14400F, RTX 5060 8GB, 16GB DDR5, 1": {
-      "id": "Amazon.sa::Gaming PC – Intel Core i5-14400F, RTX 5060 8GB, 16GB DDR5, 1",
+    "Amazon.sa::Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeo": {
+      "id": "Amazon.sa::Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeo",
       "store": "Amazon.sa",
-      "title": "Gaming PC – Intel Core i5-14400F, RTX 5060 8GB, 16GB DDR5, 1TB NVMe SSD, 600W PSU, ARGB ATX Case with 6 ARGB Fans & Remote, Windows 11 Pro (White)",
-      "price": 6179.0,
-      "url": "https://www.amazon.sa/-/en/Gaming-PC-i5-14400F-Remote-Windows/dp/B0FN8FQQDF/ref=sr_1_47",
-      "prev_price": null,
-      "lowest_price": 6179.0,
-      "status": "new"
+      "title": "Gaming PC Desktop Computer, Ryzen 5 5500 up to 4.2GHz, Radeon RX 580 8GB,",
+      "price": 5010.31,
+      "url": "https://www.amazon.sa/-/en/Desktop-Computer-Bluetooth-Windows-Cooled%EF%BC%8C650W/dp/B0HF6R7QRL/ref=sr_1_34",
+      "prev_price": 5012.26,
+      "lowest_price": 5010.31,
+      "status": "drop"
     }
   }
 }
