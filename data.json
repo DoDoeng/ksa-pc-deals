@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:00 PM KSA",
+  "updated_at": "2027-01-01 06:30 PM KSA",
   "items": {
     "PCD::PC GAMING Ultra 5 230F, RTX 3050, 16GB, SSD 1TB, WINDOWS 11,": {
       "id": "PCD::PC GAMING Ultra 5 230F, RTX 3050, 16GB, SSD 1TB, WINDOWS 11,",
@@ -186,59 +186,89 @@
       "store": "Amazon.sa",
       "title": "TechTroniX TTX-ECO Gaming PC Assembly - RTX 5060, i5-14400F, H610,16GB DDR4",
       "price": 5299.0,
-      "url": "https://www.amazon.sa/-/en/TechTroniX-TTX-ECO-Gaming-Assembly-i5-14400F/dp/B0FF3G34CP/ref=sr_1_5",
+      "url": "https://www.amazon.sa/-/en/TechTroniX-TTX-ECO-Gaming-Assembly-i5-14400F/dp/B0FF3G34CP/ref=sr_1_6",
       "prev_price": 5299.0,
       "lowest_price": 5299.0,
       "status": "tracked"
+    },
+    "Amazon.sa::ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB": {
+      "id": "Amazon.sa::ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB",
+      "store": "Amazon.sa",
+      "title": "ASA Gaming PC i5-14400F, RTX 5060 8GB OC, 16GB DDR5 RAM, 1TB NVMe SSD, H610M-A WIFI Panel, 750W, RGB Cooling",
+      "price": 5399.0,
+      "url": "https://www.amazon.sa/-/en/ASA-Gaming-i5-14400F-H610M-Cooling/dp/B0GJLS46F5/ref=sr_1_7",
+      "prev_price": null,
+      "lowest_price": 5399.0,
+      "status": "new"
     },
     "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Moth": {
       "id": "Amazon.sa::INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Moth",
       "store": "Amazon.sa",
       "title": "INFINIARC RTX 5060 Gaming Desktop PC (Cube Case, B860-N Motherboard, RTX 5060 8GB GPU, Intel Core Ultra 5 225F CPU, 16GB DDR5 RAM, 1TB SSD M.2, Digital ARGB Air Cooler, 650W PSU, Windows Pro) Black",
       "price": 5899.0,
-      "url": "https://www.amazon.sa/-/en/INFINIARC-Desktop-Motherboard-Digital-Windows/dp/B0HP1J722T/ref=sr_1_7",
+      "url": "https://www.amazon.sa/-/en/INFINIARC-Desktop-Motherboard-Digital-Windows/dp/B0HP1J722T/ref=sr_1_11",
       "prev_price": 5899.0,
       "lowest_price": 5899.0,
       "status": "tracked"
     },
-    "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO BLACK - RTX 5060Ti 8GB": {
-      "id": "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO BLACK - RTX 5060Ti 8GB",
+    "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5": {
+      "id": "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5",
       "store": "Amazon.sa",
-      "title": "TechTroniX Gaming PC Bundle – TTX-ECO BLACK - RTX 5060Ti 8GB || i5-14400F || H610 + WiFi-Bluetooth || 32GB DDR4 || 1TB M.2",
-      "price": 5899.0,
-      "url": "https://www.amazon.sa/-/en/TechTroniX-Gaming-Bundle-i5-14400F-WiFi-Bluetooth/dp/B0FF3F41RY/ref=sr_1_8",
-      "prev_price": 5899.0,
-      "lowest_price": 5899.0,
-      "status": "tracked"
+      "title": "TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 5060 || i5-14400F || H610 + WiFi-Bluetooth || 16GB DDR4 || 1TB M.2",
+      "price": 5449.0,
+      "url": "https://www.amazon.sa/-/en/TechTroniX-Gaming-Bundle-i5-14400F-WiFi-Bluetooth/dp/B0FSKZ77GH/ref=sr_1_12",
+      "prev_price": null,
+      "lowest_price": 5449.0,
+      "status": "new"
+    },
+    "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ": {
+      "id": "Amazon.sa::Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 ",
+      "store": "Amazon.sa",
+      "title": "Vega Max Gaming PC - Intel Core i5-12400F / NVIDIA RTX 5060 8GB / 32GB DDR4-3200MHz RAM / 1TB NVMe SSD /7 ARGB Fans/Wifi & Bluetooth/Black Case",
+      "price": 4999.0,
+      "url": "https://www.amazon.sa/-/en/Gasin-Vega-Max-Gaming-DDR4-3200MHz/dp/B0HBVKF43N/ref=sr_1_15",
+      "prev_price": null,
+      "lowest_price": 4999.0,
+      "status": "new"
+    },
+    "Amazon.sa::Pro Tech Solutions AQUA Gaming PC - Intel Core i5-14400F, NV": {
+      "id": "Amazon.sa::Pro Tech Solutions AQUA Gaming PC - Intel Core i5-14400F, NV",
+      "store": "Amazon.sa",
+      "title": "Pro Tech Solutions AQUA Gaming PC - Intel Core i5-14400F, NVIDIA GeForce RTX 5060 Ti 8GB, 16GB DDR5 5600MHz RAM, 1TB Gen4 NVMe SSD, ASUS H610M-A WiFi, 750W 80+ Bronze PSU, Win 11 Pro, 2Yr Warranty.",
+      "price": 5950.0,
+      "url": "https://www.amazon.sa/-/en/Tech-Solutions-AQUA-Gaming-H610M/dp/B0H9HLQ7KH/ref=sr_1_16",
+      "prev_price": null,
+      "lowest_price": 5950.0,
+      "status": "new"
     },
     "Amazon.sa::Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, R": {
       "id": "Amazon.sa::Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, R",
       "store": "Amazon.sa",
       "title": "Pro Tech Solution Arctic Gaming PC – Intel Core i5-12400F, RTX 5060 Ti 8GB OC, 16GB RAM DDR4 3600MT/s (2x8),H610M-A CSM D4, 1TB NVMe SSD, 750W Bronze PSU, 7 ARGB Fans, Windows 11 Pro, 2-Year Warranty",
       "price": 5299.0,
-      "url": "https://www.amazon.sa/-/en/Tech-Solution-Arctic-Gaming-H610M/dp/B0GRBRMSN9/ref=sr_1_17",
+      "url": "https://www.amazon.sa/-/en/Tech-Solution-Arctic-Gaming-H610M/dp/B0GRBRMSN9/ref=sr_1_23",
       "prev_price": 5299.0,
       "lowest_price": 5299.0,
       "status": "tracked"
     },
-    "Amazon.sa::LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4": {
-      "id": "Amazon.sa::LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4",
+    "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 3060 12GB ": {
+      "id": "Amazon.sa::TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 3060 12GB ",
       "store": "Amazon.sa",
-      "title": "LXZ Gaming PC Desktop Computer, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVME SSD, Prebuilt Tower PC with Integrated Graphics, WiFi, RGB Cooling Fans, for Home Office and Student, White Tempered Glass Case",
-      "price": 4726.02,
-      "url": "https://www.amazon.sa/-/en/LXZ-Computer-Prebuilt-Integrated-Graphics/dp/B0DQDFNDZD/ref=sr_1_36",
-      "prev_price": 4726.02,
-      "lowest_price": 4726.02,
-      "status": "tracked"
-    },
-    "Amazon.sa::Pro Tech Solution Shadow Gaming PC – Intel i5-12400F, RTX 50": {
-      "id": "Amazon.sa::Pro Tech Solution Shadow Gaming PC – Intel i5-12400F, RTX 50",
-      "store": "Amazon.sa",
-      "title": "Pro Tech Solution Shadow Gaming PC – Intel i5-12400F, RTX 5060 Ti OC 8GB, ASUS Prime H610M-A WiFi DDR5, 16GB DDR5 5600MHz RAM, 1TB Gen4 NVMe SSD, 650W 80+ Bronze PSU, Aerocool P500C ARGB Case, Win 11",
-      "price": 5300.0,
-      "url": "https://www.amazon.sa/-/en/Tech-Solution-Shadow-Gaming-H610M/dp/B0GRBLKFDB/ref=sr_1_48",
+      "title": "TechTroniX Gaming PC Bundle – TTX-ECO WHITE - RTX 3060 12GB || i5-12400F || H610 + WiFi-Bluetooth || 16GB DDR4 || 1TB M.2",
+      "price": 4899.0,
+      "url": "https://www.amazon.sa/-/en/TechTroniX-Gaming-Bundle-i5-12400F-WiFi-Bluetooth/dp/B0F7Y323G7/ref=sr_1_26",
       "prev_price": null,
-      "lowest_price": 5300.0,
+      "lowest_price": 4899.0,
+      "status": "new"
+    },
+    "Amazon.sa::LXZ - Desktop PC, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVMe SSD": {
+      "id": "Amazon.sa::LXZ - Desktop PC, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVMe SSD",
+      "store": "Amazon.sa",
+      "title": "LXZ - Desktop PC, AMD Ryzen 7 5700G, 16GB DDR4, 1TB NVMe SSD, Pre-built Tower PC with Integrated Graphics, WiFi, RGB Cooling Fans",
+      "price": 4770.53,
+      "url": "https://www.amazon.sa/-/en/LXZ-Computer-Prebuilt-Integrated-Graphics/dp/B0DQDFNDZD/ref=sr_1_36",
+      "prev_price": null,
+      "lowest_price": 4770.53,
       "status": "new"
     }
   }
