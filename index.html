@@ -44,8 +44,18 @@ body.newyear-theme .card {
     .old-price { font-size: 0.8rem; color: #94a3b8; text-decoration: line-through; margin-left: 6px; }
     .visit { background: #3b82f6; color: #fff; text-decoration: none; padding: 7px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; }
   </style>
-</head>
+</head><script>
+  const now = new Date();
+  const month = now.getMonth() + 1; // 1 = Jan
+  const day = now.getDate();
+
+  // Active from Jan 1 through Jan 7
+  if (month === 1 && day <= 31) {
+    document.body.classList.add("newyear-theme");
+  }
+</script>
 <body>
+  
   <header>
     <h1>🖥 KSA Pre-Built PCs (5k–6k SAR)</h1>
     <div class="meta" id="updated">Loading latest prices...</div>
